@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events Assignment</title>
+  <style>
+    /* Assignment 3 styling */
+    #imgBox {
+      width: 320px;
+      margin-top: 20px;
+      padding: 10px;
+      border: 3px solid #6a5acd;
+      border-radius: 12px;
+      box-shadow: 6px 6px 18px rgba(0, 0, 0, 0.3);
+      text-align: center;
+      display: none;
+    }
+    #imgBox img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    button {
+      margin-top: 10px;
+      padding: 8px 16px;
+      border: none;
+      border-radius: 6px;
+      background-color: #6a5acd;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #483d8b;
+    }
+  </style>
+</head>
+<body>
+  <h1>JavaScript Events Assignment</h1>
+
+  <!-- Assignment 1: Individual check name and email -->
+  <h2>Form Validation</h2>
+  <form onsubmit="return validateForm()">
+    Name: <input id="name" type="text" placeholder="Enter your name">
+    <br><br>
+    Email: <input id="email" type="email" placeholder="Enter your email">
+    <br><br>
+    <button type="submit">Submit</button>
+  </form>
+
+  <hr>
+
+  <!-- Assignment 2: Show less clickable with sliced text -->
+  <h2>Show More / Less</h2>
+  <p id="para">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent at lorem vitae odio tincidunt dignissim. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.</p>
+  <button id="toggleBtn" onclick="togglePara()">Show Less</button>
+
+  <hr>
+
+  <!-- Assignment 3: Modern styled div with image -->
+  <h2>Surprise Image</h2>
+  <button onclick="insertImage()">Click for surprise image</button>
+  <div id="imgBox"></div>
+
+  <script src="index.js"></script>
+</body>
+</html>
